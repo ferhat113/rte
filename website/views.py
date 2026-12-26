@@ -2,9 +2,9 @@ from django.shortcuts import render
 
 PRESTATIONS = [
     {"icon": "⚡", "title": "Transport express",
-     "text": "Enlèvement et livraison urgents, en direct, pour vos colis et marchandises (jusqu'à 650 kg/4 m³)."},
+     "text": "Enlèvement et livraison urgents, en direct, pour vos colis et marchandises (véhicule de 4 m³, jusqu'à 650 kg)."},
     {"icon": "🔁", "title": "Tournée régulière",
-     "text": "Des tournées programmées (quotidiennes, hebdomadaires...) pour les commerces, artisans et entreprises."},
+     "text": "Des tournées organisées selon vos besoins : ponctuelles, récurrentes ou quotidiennes, pour les professionnels."},
     {"icon": "📦", "title": "Messagerie et distribution",
      "text": "Enlèvement et livraison de colis et de petites marchandises d'un point A à un point B, chez le client ou sur le chantier, à la date et à l'adresse de votre choix."},
     {"icon": "🏠", "title": "Petit déménagement",

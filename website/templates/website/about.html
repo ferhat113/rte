@@ -6,7 +6,7 @@
   <h1 class="fw-bold">À propos de {{ company_name }}</h1>
   <div class="row g-5 mt-1">
     <div class="col-lg-7">
-      {% include "website/_presentation.html" %}
+      {% include "website/_presentation.html" with about_version=True %}
       <p class="mt-4">Spécialisée dans le transport léger, l'entreprise dispose d'un véhicule utilitaire d'une capacité de {{ vehicle_capacity }} et d'une charge utile de {{ vehicle_payload }}.</p>
 
       <h2 class="h4 fw-bold mt-4">Nos activités</h2>
