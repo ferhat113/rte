@@ -15,7 +15,7 @@ def company_settings(request):
     rcs = os.getenv("COMPANY_RCS", "Grasse")
     return {
         "company_name": os.getenv("COMPANY_NAME", "RivTrans express"),
-        "company_email": os.getenv("COMPANY_EMAIL", "Rivtransexpress06@gmail.com"),
+        "company_email": os.getenv("COMPANY_CONTACT_EMAIL", "contact@rivtrans-express.fr"),
         "company_phone": phone_display,
         "company_phone_link": phone_intl,
         "company_legal_form": os.getenv("COMPANY_LEGAL_FORM", "SARL"),

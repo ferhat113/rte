@@ -32,7 +32,7 @@ docker compose exec web python manage.py createsuperuser
 > Si vous aviez déjà lancé l'ancienne version, supprimez l'ancienne base avec `docker compose down -v` avant de relancer (le schéma du formulaire a changé).
 
 ## Informations de l'entreprise
-Elles sont définies par défaut dans `website/context_processors.py` et modifiables via `.env` (`COMPANY_*`).
+Elles sont définies par défaut dans `website/context_processors.py` et modifiables via `.env` (`COMPANY_*`). L'e-mail de contact affiché sur le site est `COMPANY_CONTACT_EMAIL` (contact@rivtrans-express.fr).
 
 ## E-mails
 Sans `EMAIL_HOST`, les notifications s'affichent dans la console. Pour Gmail, renseigner `EMAIL_HOST=smtp.gmail.com`, `EMAIL_HOST_USER` et un **mot de passe d'application** Google dans `.env`.
