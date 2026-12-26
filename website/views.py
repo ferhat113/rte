@@ -2,7 +2,7 @@ from django.shortcuts import render
 
 PRESTATIONS = [
     {"icon": "⚡", "title": "Transport express",
-     "text": "Enlèvement et livraison urgents, en direct, pour vos colis et marchandises (véhicule de 4 m³, jusqu'à 650 kg)."},
+     "text": "Enlèvement et livraison urgents, en direct, de vos colis et marchandises (véhicule de 4 m³, charge utile jusqu’à 650 kg)."},
     {"icon": "🔁", "title": "Tournée régulière",
      "text": "Des tournées organisées selon vos besoins : ponctuelles, récurrentes ou quotidiennes, pour les professionnels."},
     {"icon": "📦", "title": "Messagerie et distribution",
@@ -10,7 +10,7 @@ PRESTATIONS = [
     {"icon": "🏠", "title": "Petit déménagement",
      "text": "Pour vos petits volumes (studio, quelques meubles, cartons...) : transport de vos affaires d'une adresse à une autre."},
     {"icon": "🚐", "title": "Location avec chauffeur",
-     "text": "Un véhicule utilitaire avec son chauffeur pour vos livraisons, vos remplacements ou vos pics d'activité."},
+     "text": "Un véhicule utilitaire avec chauffeur, pour vos livraisons, vos remplacements ou pour faire face à vos pics d’activité."},
 ]
 
 
